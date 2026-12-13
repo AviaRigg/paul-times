@@ -85,6 +85,20 @@
   "added": "2026-12-02"
  },
  {
+  "t": "The One Piece",
+  "label": "4 Feb 2027",
+  "date": "2027-02-04",
+  "attrs": {
+   "data-pwiki": "en|The_One_Piece",
+   "data-t": "The One Piece",
+   "data-yt": "Dh8wBxUv3Is",
+   "data-about": "A new anime retelling of Luffy's pirate adventure from the start, made for Netflix.",
+   "data-meta": "Anime · Netflix",
+   "data-where": "Netflix from 4 February 2027"
+  },
+  "added": "2026-12-13"
+ },
+ {
   "t": "Ice Age: Boiling Point",
   "label": "5 Feb",
   "date": "2027-02-05",
@@ -141,6 +155,20 @@
   "added": "2026-10-26"
  },
  {
+  "t": "Voltron",
+  "label": "5 May 2027",
+  "date": "2027-05-05",
+  "attrs": {
+   "data-pwiki": "en|Voltron",
+   "data-t": "Voltron",
+   "data-yt": "4nqSLB4iz8w",
+   "data-about": "Prime Video revives the giant robot franchise for a new series.",
+   "data-meta": "Series · Prime Video",
+   "data-where": "Prime Video from 5 May 2027"
+  },
+  "added": "2026-12-13"
+ },
+ {
   "t": "Star Wars: Starfighter",
   "label": "28 May 2027",
   "date": "2027-05-28",
@@ -154,5 +182,19 @@
    "data-where": "Cinemas, Netherlands date to be confirmed"
   },
   "added": "2026-12-01"
+ },
+ {
+  "t": "Spider-Man: Beyond the Spider-Verse",
+  "label": "Jun 2027",
+  "date": "2027-06",
+  "attrs": {
+   "data-pwiki": "en|Spider-Man:_Beyond_the_Spider-Verse",
+   "data-t": "Spider-Man: Beyond the Spider-Verse",
+   "data-yt": "0UilW2umxG8",
+   "data-about": "Miles Morales returns in the third chapter of the Spider-Verse saga, after the cliffhanger of Across the Spider-Verse. Teaser shown at CCXP Brazil.",
+   "data-meta": "Animation · Sony Pictures Animation",
+   "data-where": "Cinemas, US 18 June 2027; Dutch date to be confirmed"
+  },
+  "added": "2026-12-13"
  }
 ]
