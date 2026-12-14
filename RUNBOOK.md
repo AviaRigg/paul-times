@@ -69,6 +69,13 @@ word of `parts/front.html`:
    runs one photo pass (a Sonnet agent, capped searches) before the final ship.
 4. Before the final report, open the front in `kit/preview_check.py` or check the front photo URL with curl yourself.
 
+**Nothing ships unless it is sourced (Paul's rule, 14 Dec 2026,** after the front, France lead and editorial said Lisnard refuses a primary with Philippe, when it is Philippe who refuses and Lisnard who wants one; the agent's notes had it right and the editor flipped it while rewriting).
+1. Every factual statement in the paper (who did what, who supports or refuses what, numbers, dates, results, quotes) must be traceable to the research notes or to a source read in this run. If you cannot point to where a fact came from, cut it or check it before shipping.
+2. When rewriting agents' material into the front, teasers, five lines, week or editorial, re-read the source sentence for every fact you restate. Pay special attention to direction: who refuses and who asks, who wins and who loses, up or down, for or against, before or after.
+3. Before the final ship, the editor re-reads `front.html`, `week.html` (editorial included) and each section lead side by side with the notes and `.srcs` links, line by line, and fixes or removes anything unsupported. An opinion piece may argue, but its facts follow the same rule.
+4. When in doubt, leave it out or say plainly what is not confirmed. A shorter true story beats a fuller wrong one.
+5. If a wrong fact went out, correct it in place and in the Corrections box on the Back page, the same day.
+
 ## Run order (the daily routine; every step is one or two tool calls)
 
 Set once: `export TPT_PASSWORD=<code from your task instructions>` (never print it or commit it). `<id>` is the morning's date;
@@ -160,4 +167,5 @@ like "jeudi 15 octobre". The app's buttons switch language by themselves. For `f
 - No page is ever empty or thin (11 Nov 2026). Local always has real Annecy and Haute-Savoie stories; ODS Radio (odsradio.com/news/locales) is the fallback that always has them. `kit/lint.py` blocks a Local page with fewer than 5 stories, any other section with fewer than 2, and a lead that says there is no news.
 - ETF figures come from the Google Sheet `Paul Money v2`, never the old `ETF_Investment_Plan` (27 Nov 2026).
 - Only fresh news (27 Nov 2026): every story is about yesterday or overnight, or a new development; each section lead and status story is re-checked with a "latest" search before shipping. Lint blocks stale stories.
+- Nothing ships unless it is sourced (14 Dec 2026): every fact in the paper, from agents or the editor, must match the notes or a source read in the run; the editor checks the front, editorial and section leads against their sources before the final ship. See "Nothing ships unless it is sourced" above.
 - Coming soon is persistent (11 Nov 2026): once a title is listed it stays until its release date, then leaves. `kit/coming-soon.json` holds the list, `kit/coming_soon.py` merges and renders it at assembly; agents only add new titles and updates.
